@@ -1,6 +1,6 @@
 # GIFNOVA - TGH Assessment
 
-**Project Link**: [Insert Link Here]
+**Project Link**: [https://tgh-gif-explorer.vercel.app/](https://tgh-gif-explorer.vercel.app/)
 
 I created **GifNova**, a GIF explorer application built with the **GIPHY Public API**. This project demonstrates a production-grade implementation of a GIF search and discovery platform.
 

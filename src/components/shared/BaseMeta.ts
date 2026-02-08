@@ -20,7 +20,6 @@ export const BaseMeta = ({
     return {
         title: fullTitle,
         description,
-
         openGraph: {
             title: fullTitle,
             description,

@@ -11,10 +11,9 @@ const COLORS = [
 ];
 
 export const ContentLoader: FC = () => {
-    // Generate a deterministic or random set of heights for the skeleton
     const [placeholders] = useState(() => Array.from({ length: 12 }).map((_, i) => ({
         id: i,
-        height: 150 + (i % 4) * 85, // Deterministic height to avoid hydration mismatch
+        height: 150 + (i % 4) * 85,
         color: COLORS[i % COLORS.length],
     })));
 

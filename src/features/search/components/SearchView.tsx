@@ -1,5 +1,5 @@
 "use client";
-import { GifGridView } from "@/components/shared/GifGridView";
+import { GifGridView } from "@/features/home/components/GifGridView";
 import { API_ENDPOINTS } from "@/config/endpoint";
 import useFetchPagination from "@/services/fetch/useFetchPagination";
 import { TGif } from "@/features/home/types/home.type";

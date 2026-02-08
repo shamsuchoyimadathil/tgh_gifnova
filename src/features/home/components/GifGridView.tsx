@@ -5,7 +5,7 @@ import { BaseDataState } from "@/components/shared/BaseDataState";
 import { BaseInfiniteScroll } from "@/components/shared/BaseInfiniteScroll";
 import { BaseModal } from "@/components/shared/BaseModal";
 import { Button } from "@/components/ui/button";
-import { ContentLoader } from "@/components/shared/ContentLoader";
+import { ContentLoader } from "@/features/home/components/ContentLoader";
 import { UseFetchPageRes } from "@/services/fetch/useFetchPagination";
 import Image from "next/image";
 import { FC, useEffect, useState } from "react";

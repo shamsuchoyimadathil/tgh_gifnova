@@ -93,7 +93,7 @@ export const SearchAutocomplete: FC = () => {
                 </div>
                 <Button
                     onClick={() => handleSearch(query)}
-                    className="h-12 px-6 bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 rounded-l-none hover:opacity-95 transition-all duration-300 font-bold tracking-wide"
+                    className="h-12 px-6 bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 rounded-l-none hover:opacity-95 transition-all duration-300 font-bold tracking-wide cursor-pointer"
                 >
                     <Search className="text-white w-6 h-6" />
                 </Button>
@@ -119,7 +119,7 @@ export const SearchAutocomplete: FC = () => {
                                     <Button
                                         variant="ghost"
                                         onClick={() => handleSearch(item.name)}
-                                        className="w-full justify-start text-left h-auto px-4 py-3 hover:bg-accent/50 text-foreground font-medium text-lg gap-3 transition-colors group/item"
+                                        className="w-full justify-start text-left h-auto px-4 py-3 hover:bg-accent/50 text-foreground font-medium text-lg gap-3 transition-colors group/item cursor-pointer"
                                     >
                                         <Search size={18} className="text-muted-foreground group-hover/item:text-purple-400 transition-colors" />
                                         {item.name}

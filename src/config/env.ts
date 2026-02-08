@@ -4,10 +4,13 @@ import "dotenv/config";
 const createEnv = () => {
     const EnvSchema = z.object({
         API_URL: z.string(),
+        GIPHY_API_KEY: z.string()
     });
 
     const envVars = {
         API_URL: process.env.NEXT_PUBLIC_API_URL,
+        GIPHY_API_KEY: process.env.NEXT_PUBLIC_GIPHY_API_KEY,
+
     };
 
     const parsedEnv = EnvSchema.safeParse(envVars);
